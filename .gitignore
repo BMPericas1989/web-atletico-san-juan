@@ -1,0 +1,9 @@
+# Copias temporales del actualizador
+datos/competiciones/*.tmp
+datos/competiciones/tmp*.sqlite
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

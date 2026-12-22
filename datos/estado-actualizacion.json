@@ -1,0 +1,75 @@
+{
+  "actualizado": "2026-12-22T08:57:03+00:00",
+  "equipos": {
+    "prebenjamin-a": {
+      "ok": true,
+      "fecha": "2026-12-21T21:47:22+00:00",
+      "competicion": "LIGA PREBENJAMÍN PRIMERA, GRUPO 1",
+      "partidos": 56,
+      "jugados": 8
+    },
+    "benjamin-a": {
+      "ok": true,
+      "fecha": "2026-12-21T21:47:54+00:00",
+      "competicion": "LIGA BENJAMÍN PREFERENTE, GRUPO 2",
+      "partidos": 90,
+      "jugados": 10
+    },
+    "benjamin-b": {
+      "ok": true,
+      "fecha": "2026-12-21T22:08:27+00:00",
+      "competicion": "LIGA BENJAMÍN SEGUNDA, GRUPO 3",
+      "partidos": 110,
+      "jugados": 10
+    },
+    "benjamin-c": {
+      "ok": true,
+      "fecha": "2026-12-21T22:08:59+00:00",
+      "competicion": "LIGA BENJAMÍN SEGUNDA, GRUPO 1",
+      "partidos": 132,
+      "jugados": 12
+    },
+    "alevin-a": {
+      "ok": true,
+      "fecha": "2026-12-21T22:29:31+00:00",
+      "competicion": "LIGA ALEVÍN PRIMERA, GRUPO 2",
+      "partidos": 90,
+      "jugados": 15
+    },
+    "alevin-b": {
+      "ok": true,
+      "fecha": "2026-12-21T22:30:04+00:00",
+      "competicion": "LIGA ALEVÍN SEGUNDA, GRUPO 6",
+      "partidos": 72,
+      "jugados": 12
+    },
+    "infantil-a": {
+      "ok": true,
+      "fecha": "2026-12-22T08:56:31+00:00",
+      "competicion": "LIGA INFANTIL SEGUNDA, GRUPO 2",
+      "partidos": 110,
+      "jugados": 22
+    },
+    "cadete-a": {
+      "ok": true,
+      "fecha": "2026-12-21T21:26:17+00:00",
+      "competicion": "LIGA CADETE PRIMERA, GRUPO 4",
+      "partidos": 156,
+      "jugados": 61
+    },
+    "juvenil-a": {
+      "ok": true,
+      "fecha": "2026-12-21T21:26:49+00:00",
+      "competicion": "LIGA JUVENIL PRIMERA, GRUPO 2",
+      "partidos": 240,
+      "jugados": 99
+    },
+    "regional": {
+      "ok": true,
+      "fecha": "2026-12-21T21:03:21+00:00",
+      "competicion": "PRIMERA DIVISIÓN REGIONAL, GRUPO 2",
+      "partidos": 306,
+      "jugados": 134
+    }
+  }
+}

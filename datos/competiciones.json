@@ -1,0 +1,17 @@
+{
+  "_ayuda": "Equipos del club que se actualizan solos desde la FTF. 'codigo_equipo' es el código del equipo en ftf.es y no cambia entre temporadas. La competición y el grupo se buscan solos cada temporada; solo si la FTF los cambia de forma rara se pueden fijar con 'competicion_fija': {\"codcompeticion\": 0, \"codgrupo\": 0}.",
+  "codigo_club": 1053,
+  "temporada": "auto",
+  "equipos": [
+    { "slug": "prebenjamin-a", "codigo_equipo": 162,  "nombre": "Prebenjamín A", "modo": "standard" },
+    { "slug": "benjamin-a",    "codigo_equipo": 407,  "nombre": "Benjamín A",    "modo": "standard" },
+    { "slug": "benjamin-b",    "codigo_equipo": 408,  "nombre": "Benjamín B",    "modo": "standard" },
+    { "slug": "benjamin-c",    "codigo_equipo": 409,  "nombre": "Benjamín C",    "modo": "standard" },
+    { "slug": "alevin-a",      "codigo_equipo": 631,  "nombre": "Alevín A",      "modo": "standard" },
+    { "slug": "alevin-b",      "codigo_equipo": 2543, "nombre": "Alevín B",      "modo": "standard" },
+    { "slug": "infantil-a",    "codigo_equipo": 2669, "nombre": "Infantil",      "modo": "standard" },
+    { "slug": "cadete-a",      "codigo_equipo": 3242, "nombre": "Cadete",        "modo": "standard" },
+    { "slug": "juvenil-a",     "codigo_equipo": 835,  "nombre": "Juvenil",       "modo": "standard" },
+    { "slug": "regional",      "codigo_equipo": 942,  "nombre": "Regional",      "modo": "regional" }
+  ]
+}
