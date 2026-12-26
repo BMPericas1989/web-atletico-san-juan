@@ -1,37 +1,37 @@
 {
-  "actualizado": "2026-12-25T15:08:12+00:00",
+  "actualizado": "2026-12-26T14:33:05+00:00",
   "equipos": {
     "prebenjamin-a": {
       "ok": true,
-      "fecha": "2026-12-25T14:34:23+00:00",
+      "fecha": "2026-12-26T13:59:14+00:00",
       "competicion": "LIGA PREBENJAMÍN PRIMERA, GRUPO 1",
       "partidos": 56,
       "jugados": 8
     },
     "benjamin-a": {
       "ok": true,
-      "fecha": "2026-12-25T14:34:56+00:00",
+      "fecha": "2026-12-26T13:59:47+00:00",
       "competicion": "LIGA BENJAMÍN PREFERENTE, GRUPO 2",
       "partidos": 90,
       "jugados": 10
     },
     "benjamin-b": {
       "ok": true,
-      "fecha": "2026-12-25T14:35:28+00:00",
+      "fecha": "2026-12-26T14:00:20+00:00",
       "competicion": "LIGA BENJAMÍN SEGUNDA, GRUPO 3",
       "partidos": 110,
       "jugados": 10
     },
     "benjamin-c": {
       "ok": true,
-      "fecha": "2026-12-25T14:43:02+00:00",
+      "fecha": "2026-12-26T14:07:54+00:00",
       "competicion": "LIGA BENJAMÍN SEGUNDA, GRUPO 1",
       "partidos": 132,
       "jugados": 12
     },
     "alevin-a": {
       "ok": true,
-      "fecha": "2026-12-25T14:43:34+00:00",
+      "fecha": "2026-12-26T14:08:26+00:00",
       "competicion": "LIGA ALEVÍN PRIMERA, GRUPO 2",
       "partidos": 90,
       "jugados": 15
@@ -42,7 +42,7 @@
       "competicion": "LIGA ALEVÍN SEGUNDA, GRUPO 6",
       "partidos": 72,
       "jugados": 12,
-      "fecha_error": "2026-12-25T14:44:05+00:00",
+      "fecha_error": "2026-12-26T14:08:58+00:00",
       "error": "no se pudo descargar https://www.ftf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=903525921&codcompeticion=903525912&codtemporada=22&CodJornada=1&CDetalle=1: la FTF devolvió una página vacía (demasiadas peticiones seguidas)"
     },
     "infantil-a": {
@@ -51,26 +51,26 @@
       "competicion": "LIGA INFANTIL SEGUNDA, GRUPO 2",
       "partidos": 110,
       "jugados": 22,
-      "fecha_error": "2026-12-25T14:51:22+00:00",
+      "fecha_error": "2026-12-26T14:16:16+00:00",
       "error": "no se pudo descargar https://www.ftf.es/pnfg/NPcd/NFG_VisCompeticiones_Equipo?cod_primaria=1000123&codequipo=2669&codtemporada=22: la FTF devolvió una página vacía (demasiadas peticiones seguidas)"
     },
     "cadete-a": {
       "ok": true,
-      "fecha": "2026-12-25T14:58:34+00:00",
+      "fecha": "2026-12-26T14:23:26+00:00",
       "competicion": "LIGA CADETE PRIMERA, GRUPO 4",
       "partidos": 156,
       "jugados": 61
     },
     "juvenil-a": {
       "ok": true,
-      "fecha": "2026-12-25T15:00:06+00:00",
+      "fecha": "2026-12-26T14:24:59+00:00",
       "competicion": "LIGA JUVENIL PRIMERA, GRUPO 2",
       "partidos": 240,
       "jugados": 99
     },
     "regional": {
       "ok": true,
-      "fecha": "2026-12-25T15:00:38+00:00",
+      "fecha": "2026-12-26T14:25:31+00:00",
       "competicion": "PRIMERA DIVISIÓN REGIONAL, GRUPO 2",
       "partidos": 306,
       "jugados": 135
